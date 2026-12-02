@@ -32,9 +32,11 @@ A 3D mobile incremental game I'm building with Unity and C#. The core loop is si
 
 I started this project to learn Unity and game development by building an actual game rather than a collection of small tutorials or prototypes. I'm taking it feature by feature, trying to understand the problems that appear as the game grows and designing around them when it makes sense.
 
-So far I've built a generic resource system for Wood and Stone, procedural resource clusters inside hexagonal regions, inventory and selling, resource unlocks, and a reusable progression system for upgrades such as carrying capacity, harvesting power, and movement speed.
+So far I've built a reusable resource system supporting six resource types (Wood, Stone, Copper, Iron, Gold, and Crystal), procedural resource clusters across hexagonal regions, and multiple biomes with their own terrain materials and resource distributions. The game also includes inventory management, selling, resource unlocks, and upgrades for carrying capacity, harvesting power, and movement speed.
 
-The next stages are focused on expanding the progression loop with new regions, resources, and eventually workers and automation. The goal is to take it beyond a learning project and release it as a real mobile game.
+One part I've particularly enjoyed is creating my own low-poly assets through procedural mesh generation in C#. I built custom mesh generators, editor tools to bake the results into reusable assets, and 30 visual variations for collectible resources. I also implemented a system that visually stacks different resources on the player's back, with individual positioning and rotation settings for each resource type.
+
+Next, I want to expand region progression and eventually introduce workers, automation, and production systems. My goal is to release the game on mobile platforms and, in the future, share some of the low-poly assets and tools I've created for free on the Unity Asset Store.
 
 ---
 
